@@ -1,7 +1,7 @@
 1:"$Sreact.fragment"
-2:I[2433,["/nathan-k-zhang/_next/static/chunks/2p06awowaldz2.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js","/nathan-k-zhang/_next/static/chunks/3wk89_7r7gesv.js","/nathan-k-zhang/_next/static/chunks/22cu79_nx145f.js"],"LifeView"]
-3:I[97367,["/nathan-k-zhang/_next/static/chunks/2p06awowaldz2.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+2:I[2433,["/nathan-k-zhang/_next/static/chunks/09x55fcl3v509.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js","/nathan-k-zhang/_next/static/chunks/0x2s1kf_a0rl1.js","/nathan-k-zhang/_next/static/chunks/17vi6-t8zms4e.js"],"LifeView"]
+3:I[97367,["/nathan-k-zhang/_next/static/chunks/09x55fcl3v509.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
 4:"$Sreact.suspense"
-:HL["/nathan-k-zhang/_next/static/chunks/0237gohemfqvg.css","style"]
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/nathan-k-zhang/_next/static/chunks/0237gohemfqvg.css","precedence":"next"}],["$","script","script-0",{"src":"/nathan-k-zhang/_next/static/chunks/3wk89_7r7gesv.js","async":true}],["$","script","script-1",{"src":"/nathan-k-zhang/_next/static/chunks/22cu79_nx145f.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"GGsVUm5tcORRbGx67FaP9"}
+:HL["/nathan-k-zhang/_next/static/chunks/35h9_dl8j4jsx.css","style"]
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{}],[["$","link","0",{"rel":"stylesheet","href":"/nathan-k-zhang/_next/static/chunks/35h9_dl8j4jsx.css","precedence":"next"}],["$","script","script-0",{"src":"/nathan-k-zhang/_next/static/chunks/0x2s1kf_a0rl1.js","async":true}],["$","script","script-1",{"src":"/nathan-k-zhang/_next/static/chunks/17vi6-t8zms4e.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"njpCWSCyKuqCee1t1DtQE"}
 5:null
