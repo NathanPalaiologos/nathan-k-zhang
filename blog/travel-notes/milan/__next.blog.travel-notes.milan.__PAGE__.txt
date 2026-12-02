@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[1667,["/nathan-k-zhang/_next/static/chunks/3fkaw9p0c8opj.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js","/nathan-k-zhang/_next/static/chunks/24a3wr6_du1yw.js"],"TravelNotes"]
+3:I[97367,["/nathan-k-zhang/_next/static/chunks/3fkaw9p0c8opj.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"chapterId":"milan"}],[["$","script","script-0",{"src":"/nathan-k-zhang/_next/static/chunks/24a3wr6_du1yw.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"8xrQHjrypmVRArNxb9yGd"}
+5:null
