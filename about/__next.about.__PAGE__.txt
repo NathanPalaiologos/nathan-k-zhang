@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
-2:I[60667,["/nathan-k-zhang/_next/static/chunks/09x55fcl3v509.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js","/nathan-k-zhang/_next/static/chunks/1r4ixxkim3lyg.js"],"AboutView"]
-e:I[97367,["/nathan-k-zhang/_next/static/chunks/09x55fcl3v509.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+2:I[60667,["/nathan-k-zhang/_next/static/chunks/289958p-0qq25.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js","/nathan-k-zhang/_next/static/chunks/1r4ixxkim3lyg.js"],"AboutView"]
+e:I[97367,["/nathan-k-zhang/_next/static/chunks/289958p-0qq25.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
 f:"$Sreact.suspense"
 3:T5801,                                     ⠁⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅                                                                                   ⠄          
   ⠁                                   ⠑⠅⠕⠅⠕⠅⠕⠅⠕⠅⠁                                                                                               
@@ -145,7 +145,7 @@ f:"$Sreact.suspense"
                             ⠁                                                                                                        ⠅          
                             ⠁                                             ⠁                                                          ⠅          
    ⠄                                                                                                                                ⠑     ⠁     
-                                                                                                                                    ⠅           0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"guilinLayers":[["$","pre",null,{"aria-hidden":"true","className":"character-map-layer character-map-water","children":"$3"}],"$L4","$L5",null],"vancouverLayers":"$L6"}],["$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"njpCWSCyKuqCee1t1DtQE"}
+                                                                                                                                    ⠅           0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"guilinLayers":[["$","pre",null,{"aria-hidden":"true","className":"character-map-layer character-map-water","children":"$3"}],"$L4","$L5",null],"vancouverLayers":"$L6"}],["$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"hn8dSMpxjgNOrmnAqhEuT"}
 9:T726b,                                                                                                                                                
                                                                                                                                                 
                                                                                                                                                 
