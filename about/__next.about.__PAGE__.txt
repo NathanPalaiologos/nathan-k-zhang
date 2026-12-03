@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
-2:I[60667,["/nathan-k-zhang/_next/static/chunks/3fkaw9p0c8opj.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js","/nathan-k-zhang/_next/static/chunks/0wnj72bss5b5e.js"],"AboutView"]
-e:I[97367,["/nathan-k-zhang/_next/static/chunks/3fkaw9p0c8opj.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+2:I[60667,["/nathan-k-zhang/_next/static/chunks/2b4kc1gsqh-j3.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js","/nathan-k-zhang/_next/static/chunks/0e0ih1cgwabcs.js"],"AboutView"]
+e:I[97367,["/nathan-k-zhang/_next/static/chunks/2b4kc1gsqh-j3.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
 f:"$Sreact.suspense"
 3:T5801,                                     ⠁⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅                                                                                   ⠄          
   ⠁                                   ⠑⠅⠕⠅⠕⠅⠕⠅⠕⠅⠁                                                                                               
@@ -145,7 +145,7 @@ f:"$Sreact.suspense"
                             ⠁                                                                                                        ⠅          
                             ⠁                                             ⠁                                                          ⠅          
    ⠄                                                                                                                                ⠑     ⠁     
-                                                                                                                                    ⠅           0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"guilinLayers":[["$","pre",null,{"aria-hidden":"true","className":"character-map-layer character-map-water","children":"$3"}],"$L4","$L5",null],"vancouverLayers":"$L6"}],["$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"8xrQHjrypmVRArNxb9yGd"}
+                                                                                                                                    ⠅           0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"guilinLayers":[["$","pre",null,{"aria-hidden":"true","className":"character-map-layer character-map-water","children":"$3"}],"$L4","$L5",null],"vancouverLayers":"$L6"}],["$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"G2Ts4J8paRPamFu100VVo"}
 9:T726b,                                                                                                                                                
                                                                                                                                                 
                                                                                                                                                 
@@ -554,7 +554,7 @@ b:T703d,⠕⠅⠕⠅⠕⠅⠕⠅⠕⠁   ⠁⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅   
 ⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄ ⠄                                               ⠄⠕⠅⠕⠅⠁⠁⠅           ⠁                                             
 ⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠁⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄⠄⠄                                    ⠕   ⠕⠅⠕⠅⠁  ⠅⠁                                                         
 ⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠁⠑⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄⠄                               ⠕⠅⠕⠅⠁⠅⠁⠁  ⠕⠁                                                          6:[["$","pre",null,{"aria-hidden":"true","className":"character-map-layer character-map-water","children":"$b"}],"$Lc","$Ld",null]
-7:["$","script","script-0",{"src":"/nathan-k-zhang/_next/static/chunks/0wnj72bss5b5e.js","async":true}]
+7:["$","script","script-0",{"src":"/nathan-k-zhang/_next/static/chunks/0e0ih1cgwabcs.js","async":true}]
 8:["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]
 11:T7747,         ⠄⠕⠅⠕⠄            ⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅  ⠄⠑⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄ ⠄       ⠅
          ⠅⠕⠅⠕⠅            ⠕⠅⠕⠅⠕⠅⠕⠁⠕⠅⠕⠅⠅⠅⠕⠅⠁⠁⠕⠅⠕⠅⠕⠅⠕⠄⠑⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠅⠄⠕⠅⠕⠅⠕⠅⠁⠅⠅   ⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠄⠕⠅⠅⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠅     ⠕⠅
