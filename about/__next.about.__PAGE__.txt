@@ -1,8 +1,9 @@
 1:"$Sreact.fragment"
-2:I[60667,["/nathan-k-zhang/_next/static/chunks/2b4kc1gsqh-j3.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js","/nathan-k-zhang/_next/static/chunks/0e0ih1cgwabcs.js"],"AboutView"]
-e:I[97367,["/nathan-k-zhang/_next/static/chunks/2b4kc1gsqh-j3.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
-f:"$Sreact.suspense"
-3:T5801,                                     ⠁⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅                                                                                   ⠄          
+2:I[60667,["/nathan-k-zhang/_next/static/chunks/0tlwr9_w49v3u.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js","/nathan-k-zhang/_next/static/chunks/1xdij1z07w3e8.js"],"AboutView"]
+3:I[1463,["/nathan-k-zhang/_next/static/chunks/0tlwr9_w49v3u.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js","/nathan-k-zhang/_next/static/chunks/1xdij1z07w3e8.js"],"CharacterMapCanvas"]
+d:I[97367,["/nathan-k-zhang/_next/static/chunks/0tlwr9_w49v3u.js","/nathan-k-zhang/_next/static/chunks/14mrh2-p_w84d.js"],"OutletBoundary"]
+e:"$Sreact.suspense"
+4:T5801,                                     ⠁⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅                                                                                   ⠄          
   ⠁                                   ⠑⠅⠕⠅⠕⠅⠕⠅⠕⠅⠁                                                                                               
    ⠄                                   ⠅⠕⠅⠕⠅⠕⠅⠕⠅                        ⠁                                                                       
                                     ⠄ ⠄⠄⠕⠅⠕⠅⠁ ⠑                                                                                     ⠐           
@@ -145,8 +146,7 @@ f:"$Sreact.suspense"
                             ⠁                                                                                                        ⠅          
                             ⠁                                             ⠁                                                          ⠅          
    ⠄                                                                                                                                ⠑     ⠁     
-                                                                                                                                    ⠅           0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"guilinLayers":[["$","pre",null,{"aria-hidden":"true","className":"character-map-layer character-map-water","children":"$3"}],"$L4","$L5",null],"vancouverLayers":"$L6"}],["$L7"],"$L8"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"G2Ts4J8paRPamFu100VVo"}
-9:T726b,                                                                                                                                                
+                                                                                                                                    ⠅           5:T726b,                                                                                                                                                
                                                                                                                                                 
                                                                                                                                                 
                                                                                                                                                 
@@ -289,8 +289,7 @@ f:"$Sreact.suspense"
                                         ⠕⠅⠕⠅⠕⠅⠕⠅⠄⠄    ⠕⠅⠁⠁⠁ ⠅⠄                                          ⠑⠁⠕⠅   ⠄⠕⠅⠑⠅⠅⠅⠕⠅⠅⠅⠕⠅⠕⠅⠄⠁⠑⠅⠕⠁⠁   ⠁   ⠁⠅⠅⠅
                                         ⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅   ⠁⠅⠅  ⠄⠕⠁                                          ⠄⠅⠕⠄⠄  ⠅⠕⠅⠅⠁⠕⠅⠕⠅⠕⠅⠕⠅⠅⠁⠅⠄  ⠅         ⠅⠅⠕⠅
                                          ⠅⠕⠅⠕⠅⠁⠅⠁ ⠑⠄⠄  ⠁⠁    ⠅⠅                                         ⠕⠅⠕⠄⠅ ⠑⠅⠕⠅⠕⠄⠁⠅⠕⠅⠕⠅⠕⠅⠅ ⠕⠅⠁ ⠁ ⠁⠅     ⠄⠕⠅⠕⠅
-                                         ⠅⠕⠅⠅    ⠄⠕⠅⠕⠅⠅⠄ ⠄    ⠁                                         ⠕⠅⠕⠅⠅ ⠕⠅⠕⠅⠕⠅ ⠁⠁⠁⠕⠅⠕⠅⠕⠅⠕⠅          ⠁⠄⠅⠁⠕⠅4:["$","pre",null,{"aria-hidden":"true","className":"character-map-layer character-map-parks","children":"$9"}]
-a:T7f2b, ⠄ ⠁  ⠅            ⠅               ⠅            ⠁⠄⠁              ⠅    ⠁                                                    ⠅     ⢀⠔⠕⠑⠁⠁⠅⠁       
+                                         ⠅⠕⠅⠅    ⠄⠕⠅⠕⠅⠅⠄ ⠄    ⠁                                         ⠕⠅⠕⠅⠅ ⠕⠅⠕⠅⠕⠅ ⠁⠁⠁⠕⠅⠕⠅⠕⠅⠕⠅          ⠁⠄⠅⠁⠕⠅6:T7f2b, ⠄ ⠁  ⠅            ⠅               ⠅            ⠁⠄⠁              ⠅    ⠁                                                    ⠅     ⢀⠔⠕⠑⠁⠁⠅⠁       
   ⠁ ⠅ ⢑            ⠄               ⠅  ⠁         ⠐⠁               ⠅                                                  ⠁     ⠅  ⢀⠐⢅⠔⠅⠁    ⠅        
     ⠅ ⠐⠅                         ⢀⠑⠅         ⠄⠁ ⠅                ⠅      ⠁                                           ⠁ ⠁  ⢀⠕⠄⠙⠕⠁⠁       ⢁     ⠄  
     ⠁  ⠅            ⠁            ⠅⠁ ⠁    ⠄  ⠁ ⠁ ⠁                ⠐                                                  ⠁⠄ ⢄⠝⢁⠁ ⠄           ⢁   ⠁   
@@ -433,8 +432,8 @@ a:T7f2b, ⠄ ⠁  ⠅            ⠅               ⠅            ⠁⠄⠁     
    ⠅ ⢀      ⠁⠄   ⠁       ⠅  ⠁                       ⢅           ⠁        ⠄⠄    ⢔⠅ ⠐⠅      ⠁⠁ ⠄ ⢁⠄           ⠁  ⠁    ⠁       ⠁ ⠑⠄⢄⢀ ⠄ ⢀  ⠅⢀ ⠄⠁   
   ⠔  ⢐     ⠁    ⠁        ⠅                           ⢕⠄      ⢀ ⠅        ⠁⠄⠁  ⢄⠕⠁⠁  ⠅           ⠅⠁                ⠄     ⠄⠁     ⠁ ⠁⠁⠁⠄ ⢀⠁⠔⠕⠁⠁ ⠁   
  ⢀⠅  ⢐   ⠁    ⠁⠁         ⠅                            ⠁⢄⢄⢄⠄⠔⠁⠁⠁⠅        ⠁⠁ ⢄⠕⠅     ⠅           ⠁              ⠁                    ⠁⠁⠐ ⠁ ⠄⠁     
- ⠔⠁⢀⠔⠁        ⠁          ⠅                             ⠁⠑⠕⢄⢄   ⠅         ⢄⠕⠁⠅⠅⠁    ⠅  ⠁⠁      ⠐                     ⠁           ⠁  ⠄⠁ ⠅⠄        5:["$","pre",null,{"aria-hidden":"true","className":"character-map-layer character-map-streets","children":"$a"}]
-b:T703d,⠕⠅⠕⠅⠕⠅⠕⠅⠕⠁   ⠁⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅                                            ⠄                                                     ⠅                          
+ ⠔⠁⢀⠔⠁        ⠁          ⠅                             ⠁⠑⠕⢄⢄   ⠅         ⢄⠕⠁⠅⠅⠁    ⠅  ⠁⠁      ⠐                     ⠁           ⠁  ⠄⠁ ⠅⠄        0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"guilinLayers":["$","$L3",null,{"mapData":{"water":"$4","parks":"$5","streets":"$6","route":"","bounds":{"west":110.06,"east":110.46,"south":25.12,"north":25.5},"grid":{"columns":144,"rows":144},"source":"CARTO Positron without labels, based on OpenStreetMap data"}}],"vancouverLayers":"$L7"}],["$L8"],"$L9"]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"-1hpMsQMgSjtyXflfIo_M"}
+a:T703d,⠕⠅⠕⠅⠕⠅⠕⠅⠕⠁   ⠁⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅                                            ⠄                                                     ⠅                          
 ⠕⠅⠕⠅⠕⠅⠕⠅⠅     ⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅                                           ⠁                                                      ⠅                          
 ⠕⠅⠕⠅⠕⠅⠕⠅⠕     ⠑⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅                                                                                                  ⠅                          
 ⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅   ⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅                                         ⠁                                                        ⠁                          
@@ -553,10 +552,7 @@ b:T703d,⠕⠅⠕⠅⠕⠅⠕⠅⠕⠁   ⠁⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅   
 ⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠄⠁⠄                                                  ⠔⠅⠕⠅⠕⠅⠕⠅⠁             ⠁                                         
 ⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄ ⠄                                               ⠄⠕⠅⠕⠅⠁⠁⠅           ⠁                                             
 ⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠁⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄⠄⠄                                    ⠕   ⠕⠅⠕⠅⠁  ⠅⠁                                                         
-⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠁⠑⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄⠄                               ⠕⠅⠕⠅⠁⠅⠁⠁  ⠕⠁                                                          6:[["$","pre",null,{"aria-hidden":"true","className":"character-map-layer character-map-water","children":"$b"}],"$Lc","$Ld",null]
-7:["$","script","script-0",{"src":"/nathan-k-zhang/_next/static/chunks/0e0ih1cgwabcs.js","async":true}]
-8:["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]
-11:T7747,         ⠄⠕⠅⠕⠄            ⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅  ⠄⠑⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄ ⠄       ⠅
+⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠁⠑⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄⠄                               ⠕⠅⠕⠅⠁⠅⠁⠁  ⠕⠁                                                          b:T7747,         ⠄⠕⠅⠕⠄            ⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅  ⠄⠑⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄ ⠄       ⠅
          ⠅⠕⠅⠕⠅            ⠕⠅⠕⠅⠕⠅⠕⠁⠕⠅⠕⠅⠅⠅⠕⠅⠁⠁⠕⠅⠕⠅⠕⠅⠕⠄⠑⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠅⠄⠕⠅⠕⠅⠕⠅⠁⠅⠅   ⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠄⠕⠅⠅⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠅     ⠕⠅
          ⠄⠕⠅⠕⠅⠁           ⠕⠅⠕⠅⠕⠅⠁ ⠕⠅⠕⠅⠅⠄⠅⠄⠅⠄⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠁⠅⠕⠅⠁⠅⠕⠅⠕⠅⠕⠅    ⠄⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠁⠅⠕⠄⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄⠕⠅⠕⠅⠕⠅⠄⠅⠕⠅    ⠕⠅
           ⠑⠅⠅⠁⠁           ⠑⠅⠕⠅⠁⠅⠅⠅⠕⠅⠕⠅⠑⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠁⠁  ⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠁⠄⠕⠅⠕⠅⠕⠅⠕⠅⠕⠄⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠄⠄⠕⠅
@@ -675,8 +671,7 @@ b:T703d,⠕⠅⠕⠅⠕⠅⠕⠅⠕⠁   ⠁⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅   
                                       ⠁           ⠑⠁   ⠅⠕         ⠕⠅⠄                                                                       ⠕⠅⠁     ⠁⠁
                                     ⠁⠄⠄⠄     ⠅⠕               ⠕⠄⠕⠄⠑⠅⠑          ⠄          ⠄⠄⠁                                               ⠕⠅   ⠄    
                                ⠄      ⠁ ⠁                     ⠁⠁⠁             ⠁         ⠄⠅⠅                                                 ⠕⠁⠁  ⠅    
-                                ⠑⠄                                         ⠁  ⠁       ⠄⠄⠕⠅⠁                                                 ⠁ ⠁       c:["$","pre",null,{"aria-hidden":"true","className":"character-map-layer character-map-parks","children":"$11"}]
-12:T8381,         ⠄              ⠑⠅         ⠄                                                  ⠁                                                               
+                                ⠑⠄                                         ⠁  ⠁       ⠄⠄⠕⠅⠁                                                 ⠁ ⠁       c:T8381,         ⠄              ⠑⠅         ⠄                                                  ⠁                                                               
                          ⢅        ⠁                                                                                                                   
          ⠅    ⠁          ⠅      ⠁       ⠁                                       ⠁                                                                     
           ⠁  ⠄⠁         ⢐⠅    ⠁ ⠁                                                                                                                     
@@ -795,5 +790,7 @@ b:T703d,⠕⠅⠕⠅⠕⠅⠕⠅⠕⠁   ⠁⠕⠅⠕⠅⠕⠅⠕⠅⠕⠅⠅   
                                 ⠁  ⠄  ⠁⠄⢝⠕⠝⠕⢝⠕⠙⢕⢝⢕⠄⢕⢝      ⠅ ⠅       ⠄   ⢸⠐ ⠕⠁⠄⠅⢙⢄           ⢀⠕         ⠁⠁⢁⠕⠁                             ⠐⢕  ⢘⠅⢁⢔⠕⢵⢕⢄
                                      ⠐⠐ ⠝⠕⠝⢕⢕⢀ ⢕⢽⢕⢕⢕⢝⠄     ⠁⠁⠅   ⠄   ⠁   ⠘⢹⢀⠕ ⠅⠄⠄⠥⢅⠄      ⠐ ⠁⢁⠅    ⠄   ⢀⢕⠭⠑⠁                               ⢕ ⢀⢕⢵⠝⠕⠕⠕⠉⠑
                                ⠄        ⠁   ⠉⠅⠝⠝⠝⢕⠝⠕⠙        ⠅            ⠈⠅⠁⠄⠁   ⠑⣵⠁       ⠁⢐⠅ ⠁  ⠅   ⢥⠁                                  ⢵ ⢽⢝⠅⠕⢄⠕⢕⠕⢕
-                                ⠁ ⠄       ⠁⠄  ⠁⠁⠑ ⠕⠕⠕        ⠅       ⠄      ⠁  ⠄⠁  ⠙⢷⠄  ⠁    ⢐⠁⠅  ⠁⠅  ⢐⠅                                   ⢕⢄⢅⢝⢕⢕⢕⠕⠅⢕⢕d:["$","pre",null,{"aria-hidden":"true","className":"character-map-layer character-map-streets","children":"$12"}]
-10:null
+                                ⠁ ⠄       ⠁⠄  ⠁⠁⠑ ⠕⠕⠕        ⠅       ⠄      ⠁  ⠄⠁  ⠙⢷⠄  ⠁    ⢐⠁⠅  ⠁⠅  ⢐⠅                                   ⢕⢄⢅⢝⢕⢕⢕⠕⠅⢕⢕7:["$","$L3",null,{"mapData":{"water":"$a","parks":"$b","streets":"$c","route":"","bounds":{"west":-123.3,"east":-122.9,"south":49.12,"north":49.43},"grid":{"columns":150,"rows":120},"source":"CARTO Positron without labels, based on OpenStreetMap data"}}]
+8:["$","script","script-0",{"src":"/nathan-k-zhang/_next/static/chunks/1xdij1z07w3e8.js","async":true}]
+9:["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]
+f:null
